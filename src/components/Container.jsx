@@ -23,22 +23,24 @@ export default function Container({ children, loading, message }) {
 }
 
 function Body({loading, message, children}) {
-    if (loading) {
-        return (
-            <div className="flex flex-col flex-1 justify-center items-center gap-4">
-                <ArrowPathIcon className="h-12 w-12 animate-spin text-gray-400" />
+    const busy = loading || !!message;
+
+    return (
+        <>
+            {/* The status region stays mounted in every state on purpose. Assistive technology
+                only announces changes inside live regions it already knows about, so a region
+                that is inserted together with its text is easily missed. While there is nothing
+                to report it collapses to a visually hidden, empty region. */}
+            <div
+                role="status"
+                aria-live="polite"
+                aria-busy={loading || undefined}
+                className={busy ? "flex flex-col flex-1 justify-center items-center gap-4" : "sr-only"}
+            >
+                {loading && <ArrowPathIcon aria-hidden="true" className="h-12 w-12 animate-spin text-gray-400" />}
                 {message && <p className="text-center text-lg text-gray-600">{message}</p>}
             </div>
-        );
-    } else if (message) {
-        return (
-            <div className="flex flex-col flex-1 justify-center items-center gap-4">
-                <p className="text-center text-lg text-gray-600">{message}</p>
-            </div>
-        );
-    } else {
-        return (
-            <div className="flex flex-col gap-4">{children}</div>
-        );
-    }
+            {!busy && <main className="flex flex-col gap-4">{children}</main>}
+        </>
+    );
 }

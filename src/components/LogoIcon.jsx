@@ -1,6 +1,6 @@
-export default function LogoIcon({className}) {
+export default function LogoIcon({ className, ...rest }) {
     return (
-        <svg id="Signet" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"viewBox="0 0 250 250" className={className}>
+        <svg {...rest} id="Signet" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"viewBox="0 0 250 250" className={className}>
             <g id="Logo_-_Signet">
                 <g id="Signet-2" data-name="Signet">
                     <g>

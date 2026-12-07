@@ -1,8 +1,8 @@
-import * as U from "react";
-import L, { useState as C1, useRef as S1, useCallback as pe, useLayoutEffect as xe, useEffect as ge } from "react";
-import { useTranslation as e1, Trans as be } from "react-i18next";
-import { createPortal as me } from "react-dom";
-var V = { exports: {} }, F = {};
+import * as K from "react";
+import Y, { useState as P1, useRef as a1, useId as ge, useCallback as $, useLayoutEffect as be, useEffect as M1 } from "react";
+import { useTranslation as l1, Trans as me } from "react-i18next";
+import { createPortal as ye } from "react-dom";
+var z = { exports: {} }, I = {};
 /**
  * @license React
  * react-jsx-runtime.production.min.js
@@ -12,21 +12,21 @@ var V = { exports: {} }, F = {};
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
  */
-var k1;
-function ye() {
-  if (k1) return F;
-  k1 = 1;
-  var n = L, i = Symbol.for("react.element"), o = Symbol.for("react.fragment"), d = Object.prototype.hasOwnProperty, f = n.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner, m = { key: !0, ref: !0, __self: !0, __source: !0 };
-  function h(g, u, C) {
-    var p, j = {}, T = null, W = null;
-    C !== void 0 && (T = "" + C), u.key !== void 0 && (T = "" + u.key), u.ref !== void 0 && (W = u.ref);
-    for (p in u) d.call(u, p) && !m.hasOwnProperty(p) && (j[p] = u[p]);
-    if (g && g.defaultProps) for (p in u = g.defaultProps, u) j[p] === void 0 && (j[p] = u[p]);
-    return { $$typeof: i, type: g, key: T, ref: W, props: j, _owner: f.current };
+var D1;
+function je() {
+  if (D1) return I;
+  D1 = 1;
+  var n = Y, s = Symbol.for("react.element"), o = Symbol.for("react.fragment"), i = Object.prototype.hasOwnProperty, f = n.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner, b = { key: !0, ref: !0, __self: !0, __source: !0 };
+  function v(x, u, S) {
+    var j, y = {}, k = null, O = null;
+    S !== void 0 && (k = "" + S), u.key !== void 0 && (k = "" + u.key), u.ref !== void 0 && (O = u.ref);
+    for (j in u) i.call(u, j) && !b.hasOwnProperty(j) && (y[j] = u[j]);
+    if (x && x.defaultProps) for (j in u = x.defaultProps, u) y[j] === void 0 && (y[j] = u[j]);
+    return { $$typeof: s, type: x, key: k, ref: O, props: y, _owner: f.current };
   }
-  return F.Fragment = o, F.jsx = h, F.jsxs = h, F;
+  return I.Fragment = o, I.jsx = v, I.jsxs = v, I;
 }
-var Z = {};
+var B = {};
 /**
  * @license React
  * react-jsx-runtime.development.js
@@ -36,91 +36,91 @@ var Z = {};
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
  */
-var O1;
-function je() {
-  return O1 || (O1 = 1, process.env.NODE_ENV !== "production" && (function() {
-    var n = L, i = Symbol.for("react.element"), o = Symbol.for("react.portal"), d = Symbol.for("react.fragment"), f = Symbol.for("react.strict_mode"), m = Symbol.for("react.profiler"), h = Symbol.for("react.provider"), g = Symbol.for("react.context"), u = Symbol.for("react.forward_ref"), C = Symbol.for("react.suspense"), p = Symbol.for("react.suspense_list"), j = Symbol.for("react.memo"), T = Symbol.for("react.lazy"), W = Symbol.for("react.offscreen"), t1 = Symbol.iterator, M1 = "@@iterator";
-    function D1(e) {
+var N1;
+function Ee() {
+  return N1 || (N1 = 1, process.env.NODE_ENV !== "production" && (function() {
+    var n = Y, s = Symbol.for("react.element"), o = Symbol.for("react.portal"), i = Symbol.for("react.fragment"), f = Symbol.for("react.strict_mode"), b = Symbol.for("react.profiler"), v = Symbol.for("react.provider"), x = Symbol.for("react.context"), u = Symbol.for("react.forward_ref"), S = Symbol.for("react.suspense"), j = Symbol.for("react.suspense_list"), y = Symbol.for("react.memo"), k = Symbol.for("react.lazy"), O = Symbol.for("react.offscreen"), F = Symbol.iterator, w = "@@iterator";
+    function P(e) {
       if (e === null || typeof e != "object")
         return null;
-      var r = t1 && e[t1] || e[M1];
+      var r = F && e[F] || e[w];
       return typeof r == "function" ? r : null;
     }
-    var P = n.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED;
-    function _(e) {
+    var R = n.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED;
+    function E(e) {
       {
         for (var r = arguments.length, a = new Array(r > 1 ? r - 1 : 0), l = 1; l < r; l++)
           a[l - 1] = arguments[l];
-        N1("error", e, a);
+        A1("error", e, a);
       }
     }
-    function N1(e, r, a) {
+    function A1(e, r, a) {
       {
-        var l = P.ReactDebugCurrentFrame, v = l.getStackAddendum();
-        v !== "" && (r += "%s", a = a.concat([v]));
-        var x = a.map(function(c) {
-          return String(c);
+        var l = R.ReactDebugCurrentFrame, h = l.getStackAddendum();
+        h !== "" && (r += "%s", a = a.concat([h]));
+        var p = a.map(function(d) {
+          return String(d);
         });
-        x.unshift("Warning: " + r), Function.prototype.apply.call(console[e], console, x);
+        p.unshift("Warning: " + r), Function.prototype.apply.call(console[e], console, p);
       }
     }
-    var A1 = !1, F1 = !1, Z1 = !1, L1 = !1, W1 = !1, r1;
-    r1 = Symbol.for("react.module.reference");
-    function $1(e) {
-      return !!(typeof e == "string" || typeof e == "function" || e === d || e === m || W1 || e === f || e === C || e === p || L1 || e === W || A1 || F1 || Z1 || typeof e == "object" && e !== null && (e.$$typeof === T || e.$$typeof === j || e.$$typeof === h || e.$$typeof === g || e.$$typeof === u || // This needs to include all possible module reference object
+    var F1 = !1, Z1 = !1, W1 = !1, $1 = !1, I1 = !1, s1;
+    s1 = Symbol.for("react.module.reference");
+    function B1(e) {
+      return !!(typeof e == "string" || typeof e == "function" || e === i || e === b || I1 || e === f || e === S || e === j || $1 || e === O || F1 || Z1 || W1 || typeof e == "object" && e !== null && (e.$$typeof === k || e.$$typeof === y || e.$$typeof === v || e.$$typeof === x || e.$$typeof === u || // This needs to include all possible module reference object
       // types supported by any Flight configuration anywhere since
       // we don't know which Flight build this will end up being used
       // with.
-      e.$$typeof === r1 || e.getModuleId !== void 0));
+      e.$$typeof === s1 || e.getModuleId !== void 0));
     }
-    function I1(e, r, a) {
+    function Y1(e, r, a) {
       var l = e.displayName;
       if (l)
         return l;
-      var v = r.displayName || r.name || "";
-      return v !== "" ? a + "(" + v + ")" : a;
+      var h = r.displayName || r.name || "";
+      return h !== "" ? a + "(" + h + ")" : a;
     }
-    function n1(e) {
+    function i1(e) {
       return e.displayName || "Context";
     }
-    function S(e) {
+    function M(e) {
       if (e == null)
         return null;
-      if (typeof e.tag == "number" && _("Received an unexpected object in getComponentNameFromType(). This is likely a bug in React. Please file an issue."), typeof e == "function")
+      if (typeof e.tag == "number" && E("Received an unexpected object in getComponentNameFromType(). This is likely a bug in React. Please file an issue."), typeof e == "function")
         return e.displayName || e.name || null;
       if (typeof e == "string")
         return e;
       switch (e) {
-        case d:
+        case i:
           return "Fragment";
         case o:
           return "Portal";
-        case m:
+        case b:
           return "Profiler";
         case f:
           return "StrictMode";
-        case C:
+        case S:
           return "Suspense";
-        case p:
+        case j:
           return "SuspenseList";
       }
       if (typeof e == "object")
         switch (e.$$typeof) {
-          case g:
+          case x:
             var r = e;
-            return n1(r) + ".Consumer";
-          case h:
+            return i1(r) + ".Consumer";
+          case v:
             var a = e;
-            return n1(a._context) + ".Provider";
+            return i1(a._context) + ".Provider";
           case u:
-            return I1(e, e.render, "ForwardRef");
-          case j:
+            return Y1(e, e.render, "ForwardRef");
+          case y:
             var l = e.displayName || null;
-            return l !== null ? l : S(e.type) || "Memo";
-          case T: {
-            var v = e, x = v._payload, c = v._init;
+            return l !== null ? l : M(e.type) || "Memo";
+          case k: {
+            var h = e, p = h._payload, d = h._init;
             try {
-              return S(c(x));
+              return M(d(p));
             } catch {
               return null;
             }
@@ -128,18 +128,18 @@ function je() {
         }
       return null;
     }
-    var k = Object.assign, N = 0, a1, l1, i1, s1, o1, c1, u1;
-    function f1() {
+    var D = Object.assign, Z = 0, o1, c1, u1, f1, d1, h1, v1;
+    function p1() {
     }
-    f1.__reactDisabledLog = !0;
-    function B1() {
+    p1.__reactDisabledLog = !0;
+    function V1() {
       {
-        if (N === 0) {
-          a1 = console.log, l1 = console.info, i1 = console.warn, s1 = console.error, o1 = console.group, c1 = console.groupCollapsed, u1 = console.groupEnd;
+        if (Z === 0) {
+          o1 = console.log, c1 = console.info, u1 = console.warn, f1 = console.error, d1 = console.group, h1 = console.groupCollapsed, v1 = console.groupEnd;
           var e = {
             configurable: !0,
             enumerable: !0,
-            value: f1,
+            value: p1,
             writable: !0
           };
           Object.defineProperties(console, {
@@ -152,250 +152,250 @@ function je() {
             groupEnd: e
           });
         }
-        N++;
+        Z++;
       }
     }
-    function Y1() {
+    function U1() {
       {
-        if (N--, N === 0) {
+        if (Z--, Z === 0) {
           var e = {
             configurable: !0,
             enumerable: !0,
             writable: !0
           };
           Object.defineProperties(console, {
-            log: k({}, e, {
-              value: a1
-            }),
-            info: k({}, e, {
-              value: l1
-            }),
-            warn: k({}, e, {
-              value: i1
-            }),
-            error: k({}, e, {
-              value: s1
-            }),
-            group: k({}, e, {
+            log: D({}, e, {
               value: o1
             }),
-            groupCollapsed: k({}, e, {
+            info: D({}, e, {
               value: c1
             }),
-            groupEnd: k({}, e, {
+            warn: D({}, e, {
               value: u1
+            }),
+            error: D({}, e, {
+              value: f1
+            }),
+            group: D({}, e, {
+              value: d1
+            }),
+            groupCollapsed: D({}, e, {
+              value: h1
+            }),
+            groupEnd: D({}, e, {
+              value: v1
             })
           });
         }
-        N < 0 && _("disabledDepth fell below zero. This is a bug in React. Please file an issue.");
+        Z < 0 && E("disabledDepth fell below zero. This is a bug in React. Please file an issue.");
       }
     }
-    var J = P.ReactCurrentDispatcher, q;
-    function $(e, r, a) {
+    var G = R.ReactCurrentDispatcher, X;
+    function V(e, r, a) {
       {
-        if (q === void 0)
+        if (X === void 0)
           try {
             throw Error();
-          } catch (v) {
-            var l = v.stack.trim().match(/\n( *(at )?)/);
-            q = l && l[1] || "";
+          } catch (h) {
+            var l = h.stack.trim().match(/\n( *(at )?)/);
+            X = l && l[1] || "";
           }
         return `
-` + q + e;
+` + X + e;
       }
     }
-    var z = !1, I;
+    var H = !1, U;
     {
-      var V1 = typeof WeakMap == "function" ? WeakMap : Map;
-      I = new V1();
+      var J1 = typeof WeakMap == "function" ? WeakMap : Map;
+      U = new J1();
     }
-    function d1(e, r) {
-      if (!e || z)
+    function x1(e, r) {
+      if (!e || H)
         return "";
       {
-        var a = I.get(e);
+        var a = U.get(e);
         if (a !== void 0)
           return a;
       }
       var l;
-      z = !0;
-      var v = Error.prepareStackTrace;
+      H = !0;
+      var h = Error.prepareStackTrace;
       Error.prepareStackTrace = void 0;
-      var x;
-      x = J.current, J.current = null, B1();
+      var p;
+      p = G.current, G.current = null, V1();
       try {
         if (r) {
-          var c = function() {
+          var d = function() {
             throw Error();
           };
-          if (Object.defineProperty(c.prototype, "props", {
+          if (Object.defineProperty(d.prototype, "props", {
             set: function() {
               throw Error();
             }
           }), typeof Reflect == "object" && Reflect.construct) {
             try {
-              Reflect.construct(c, []);
-            } catch (E) {
-              l = E;
+              Reflect.construct(d, []);
+            } catch (T) {
+              l = T;
             }
-            Reflect.construct(e, [], c);
+            Reflect.construct(e, [], d);
           } else {
             try {
-              c.call();
-            } catch (E) {
-              l = E;
+              d.call();
+            } catch (T) {
+              l = T;
             }
-            e.call(c.prototype);
+            e.call(d.prototype);
           }
         } else {
           try {
             throw Error();
-          } catch (E) {
-            l = E;
+          } catch (T) {
+            l = T;
           }
           e();
         }
-      } catch (E) {
-        if (E && l && typeof E.stack == "string") {
-          for (var s = E.stack.split(`
-`), R = l.stack.split(`
-`), b = s.length - 1, y = R.length - 1; b >= 1 && y >= 0 && s[b] !== R[y]; )
-            y--;
-          for (; b >= 1 && y >= 0; b--, y--)
-            if (s[b] !== R[y]) {
-              if (b !== 1 || y !== 1)
+      } catch (T) {
+        if (T && l && typeof T.stack == "string") {
+          for (var c = T.stack.split(`
+`), _ = l.stack.split(`
+`), g = c.length - 1, m = _.length - 1; g >= 1 && m >= 0 && c[g] !== _[m]; )
+            m--;
+          for (; g >= 1 && m >= 0; g--, m--)
+            if (c[g] !== _[m]) {
+              if (g !== 1 || m !== 1)
                 do
-                  if (b--, y--, y < 0 || s[b] !== R[y]) {
-                    var w = `
-` + s[b].replace(" at new ", " at ");
-                    return e.displayName && w.includes("<anonymous>") && (w = w.replace("<anonymous>", e.displayName)), typeof e == "function" && I.set(e, w), w;
+                  if (g--, m--, m < 0 || c[g] !== _[m]) {
+                    var C = `
+` + c[g].replace(" at new ", " at ");
+                    return e.displayName && C.includes("<anonymous>") && (C = C.replace("<anonymous>", e.displayName)), typeof e == "function" && U.set(e, C), C;
                   }
-                while (b >= 1 && y >= 0);
+                while (g >= 1 && m >= 0);
               break;
             }
         }
       } finally {
-        z = !1, J.current = x, Y1(), Error.prepareStackTrace = v;
+        H = !1, G.current = p, U1(), Error.prepareStackTrace = h;
       }
-      var D = e ? e.displayName || e.name : "", O = D ? $(D) : "";
-      return typeof e == "function" && I.set(e, O), O;
+      var A = e ? e.displayName || e.name : "", N = A ? V(A) : "";
+      return typeof e == "function" && U.set(e, N), N;
     }
-    function U1(e, r, a) {
-      return d1(e, !1);
+    function q1(e, r, a) {
+      return x1(e, !1);
     }
-    function J1(e) {
+    function z1(e) {
       var r = e.prototype;
       return !!(r && r.isReactComponent);
     }
-    function B(e, r, a) {
+    function J(e, r, a) {
       if (e == null)
         return "";
       if (typeof e == "function")
-        return d1(e, J1(e));
+        return x1(e, z1(e));
       if (typeof e == "string")
-        return $(e);
+        return V(e);
       switch (e) {
-        case C:
-          return $("Suspense");
-        case p:
-          return $("SuspenseList");
+        case S:
+          return V("Suspense");
+        case j:
+          return V("SuspenseList");
       }
       if (typeof e == "object")
         switch (e.$$typeof) {
           case u:
-            return U1(e.render);
-          case j:
-            return B(e.type, r, a);
-          case T: {
-            var l = e, v = l._payload, x = l._init;
+            return q1(e.render);
+          case y:
+            return J(e.type, r, a);
+          case k: {
+            var l = e, h = l._payload, p = l._init;
             try {
-              return B(x(v), r, a);
+              return J(p(h), r, a);
             } catch {
             }
           }
         }
       return "";
     }
-    var A = Object.prototype.hasOwnProperty, v1 = {}, h1 = P.ReactDebugCurrentFrame;
-    function Y(e) {
+    var W = Object.prototype.hasOwnProperty, g1 = {}, b1 = R.ReactDebugCurrentFrame;
+    function q(e) {
       if (e) {
-        var r = e._owner, a = B(e.type, e._source, r ? r.type : null);
-        h1.setExtraStackFrame(a);
+        var r = e._owner, a = J(e.type, e._source, r ? r.type : null);
+        b1.setExtraStackFrame(a);
       } else
-        h1.setExtraStackFrame(null);
+        b1.setExtraStackFrame(null);
     }
-    function q1(e, r, a, l, v) {
+    function K1(e, r, a, l, h) {
       {
-        var x = Function.call.bind(A);
-        for (var c in e)
-          if (x(e, c)) {
-            var s = void 0;
+        var p = Function.call.bind(W);
+        for (var d in e)
+          if (p(e, d)) {
+            var c = void 0;
             try {
-              if (typeof e[c] != "function") {
-                var R = Error((l || "React class") + ": " + a + " type `" + c + "` is invalid; it must be a function, usually from the `prop-types` package, but received `" + typeof e[c] + "`.This often happens because of typos such as `PropTypes.function` instead of `PropTypes.func`.");
-                throw R.name = "Invariant Violation", R;
+              if (typeof e[d] != "function") {
+                var _ = Error((l || "React class") + ": " + a + " type `" + d + "` is invalid; it must be a function, usually from the `prop-types` package, but received `" + typeof e[d] + "`.This often happens because of typos such as `PropTypes.function` instead of `PropTypes.func`.");
+                throw _.name = "Invariant Violation", _;
               }
-              s = e[c](r, c, l, a, null, "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED");
-            } catch (b) {
-              s = b;
+              c = e[d](r, d, l, a, null, "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED");
+            } catch (g) {
+              c = g;
             }
-            s && !(s instanceof Error) && (Y(v), _("%s: type specification of %s `%s` is invalid; the type checker function must return `null` or an `Error` but returned a %s. You may have forgotten to pass an argument to the type checker creator (arrayOf, instanceOf, objectOf, oneOf, oneOfType, and shape all require an argument).", l || "React class", a, c, typeof s), Y(null)), s instanceof Error && !(s.message in v1) && (v1[s.message] = !0, Y(v), _("Failed %s type: %s", a, s.message), Y(null));
+            c && !(c instanceof Error) && (q(h), E("%s: type specification of %s `%s` is invalid; the type checker function must return `null` or an `Error` but returned a %s. You may have forgotten to pass an argument to the type checker creator (arrayOf, instanceOf, objectOf, oneOf, oneOfType, and shape all require an argument).", l || "React class", a, d, typeof c), q(null)), c instanceof Error && !(c.message in g1) && (g1[c.message] = !0, q(h), E("Failed %s type: %s", a, c.message), q(null));
           }
       }
     }
-    var z1 = Array.isArray;
-    function K(e) {
-      return z1(e);
+    var G1 = Array.isArray;
+    function Q(e) {
+      return G1(e);
     }
-    function K1(e) {
+    function X1(e) {
       {
         var r = typeof Symbol == "function" && Symbol.toStringTag, a = r && e[Symbol.toStringTag] || e.constructor.name || "Object";
         return a;
       }
     }
-    function G1(e) {
+    function H1(e) {
       try {
-        return p1(e), !1;
+        return m1(e), !1;
       } catch {
         return !0;
       }
     }
-    function p1(e) {
+    function m1(e) {
       return "" + e;
     }
-    function x1(e) {
-      if (G1(e))
-        return _("The provided key is an unsupported type %s. This value must be coerced to a string before before using it here.", K1(e)), p1(e);
+    function y1(e) {
+      if (H1(e))
+        return E("The provided key is an unsupported type %s. This value must be coerced to a string before before using it here.", X1(e)), m1(e);
     }
-    var g1 = P.ReactCurrentOwner, X1 = {
+    var j1 = R.ReactCurrentOwner, Q1 = {
       key: !0,
       ref: !0,
       __self: !0,
       __source: !0
-    }, b1, m1;
-    function H1(e) {
-      if (A.call(e, "ref")) {
+    }, E1, _1;
+    function ee(e) {
+      if (W.call(e, "ref")) {
         var r = Object.getOwnPropertyDescriptor(e, "ref").get;
         if (r && r.isReactWarning)
           return !1;
       }
       return e.ref !== void 0;
     }
-    function Q1(e) {
-      if (A.call(e, "key")) {
+    function te(e) {
+      if (W.call(e, "key")) {
         var r = Object.getOwnPropertyDescriptor(e, "key").get;
         if (r && r.isReactWarning)
           return !1;
       }
       return e.key !== void 0;
     }
-    function ee(e, r) {
-      typeof e.ref == "string" && g1.current;
+    function re(e, r) {
+      typeof e.ref == "string" && j1.current;
     }
-    function te(e, r) {
+    function ne(e, r) {
       {
         var a = function() {
-          b1 || (b1 = !0, _("%s: `key` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)", r));
+          E1 || (E1 = !0, E("%s: `key` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)", r));
         };
         a.isReactWarning = !0, Object.defineProperty(e, "key", {
           get: a,
@@ -403,10 +403,10 @@ function je() {
         });
       }
     }
-    function re(e, r) {
+    function ae(e, r) {
       {
         var a = function() {
-          m1 || (m1 = !0, _("%s: `ref` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)", r));
+          _1 || (_1 = !0, E("%s: `ref` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)", r));
         };
         a.isReactWarning = !0, Object.defineProperty(e, "ref", {
           get: a,
@@ -414,70 +414,70 @@ function je() {
         });
       }
     }
-    var ne = function(e, r, a, l, v, x, c) {
-      var s = {
+    var le = function(e, r, a, l, h, p, d) {
+      var c = {
         // This tag allows us to uniquely identify this as a React Element
-        $$typeof: i,
+        $$typeof: s,
         // Built-in properties that belong on the element
         type: e,
         key: r,
         ref: a,
-        props: c,
+        props: d,
         // Record the component responsible for creating this element.
-        _owner: x
+        _owner: p
       };
-      return s._store = {}, Object.defineProperty(s._store, "validated", {
+      return c._store = {}, Object.defineProperty(c._store, "validated", {
         configurable: !1,
         enumerable: !1,
         writable: !0,
         value: !1
-      }), Object.defineProperty(s, "_self", {
+      }), Object.defineProperty(c, "_self", {
         configurable: !1,
         enumerable: !1,
         writable: !1,
         value: l
-      }), Object.defineProperty(s, "_source", {
+      }), Object.defineProperty(c, "_source", {
         configurable: !1,
         enumerable: !1,
         writable: !1,
-        value: v
-      }), Object.freeze && (Object.freeze(s.props), Object.freeze(s)), s;
+        value: h
+      }), Object.freeze && (Object.freeze(c.props), Object.freeze(c)), c;
     };
-    function ae(e, r, a, l, v) {
+    function se(e, r, a, l, h) {
       {
-        var x, c = {}, s = null, R = null;
-        a !== void 0 && (x1(a), s = "" + a), Q1(r) && (x1(r.key), s = "" + r.key), H1(r) && (R = r.ref, ee(r, v));
-        for (x in r)
-          A.call(r, x) && !X1.hasOwnProperty(x) && (c[x] = r[x]);
+        var p, d = {}, c = null, _ = null;
+        a !== void 0 && (y1(a), c = "" + a), te(r) && (y1(r.key), c = "" + r.key), ee(r) && (_ = r.ref, re(r, h));
+        for (p in r)
+          W.call(r, p) && !Q1.hasOwnProperty(p) && (d[p] = r[p]);
         if (e && e.defaultProps) {
-          var b = e.defaultProps;
-          for (x in b)
-            c[x] === void 0 && (c[x] = b[x]);
+          var g = e.defaultProps;
+          for (p in g)
+            d[p] === void 0 && (d[p] = g[p]);
         }
-        if (s || R) {
-          var y = typeof e == "function" ? e.displayName || e.name || "Unknown" : e;
-          s && te(c, y), R && re(c, y);
+        if (c || _) {
+          var m = typeof e == "function" ? e.displayName || e.name || "Unknown" : e;
+          c && ne(d, m), _ && ae(d, m);
         }
-        return ne(e, s, R, v, l, g1.current, c);
+        return le(e, c, _, h, l, j1.current, d);
       }
     }
-    var G = P.ReactCurrentOwner, y1 = P.ReactDebugCurrentFrame;
-    function M(e) {
+    var e1 = R.ReactCurrentOwner, w1 = R.ReactDebugCurrentFrame;
+    function L(e) {
       if (e) {
-        var r = e._owner, a = B(e.type, e._source, r ? r.type : null);
-        y1.setExtraStackFrame(a);
+        var r = e._owner, a = J(e.type, e._source, r ? r.type : null);
+        w1.setExtraStackFrame(a);
       } else
-        y1.setExtraStackFrame(null);
+        w1.setExtraStackFrame(null);
     }
-    var X;
-    X = !1;
-    function H(e) {
-      return typeof e == "object" && e !== null && e.$$typeof === i;
+    var t1;
+    t1 = !1;
+    function r1(e) {
+      return typeof e == "object" && e !== null && e.$$typeof === s;
     }
-    function j1() {
+    function R1() {
       {
-        if (G.current) {
-          var e = S(G.current.type);
+        if (e1.current) {
+          var e = M(e1.current.type);
           if (e)
             return `
 
@@ -486,13 +486,13 @@ Check the render method of \`` + e + "`.";
         return "";
       }
     }
-    function le(e) {
+    function ie(e) {
       return "";
     }
-    var _1 = {};
-    function ie(e) {
+    var T1 = {};
+    function oe(e) {
       {
-        var r = j1();
+        var r = R1();
         if (!r) {
           var a = typeof e == "string" ? e : e.displayName || e.name;
           a && (r = `
@@ -502,39 +502,39 @@ Check the top-level render call using <` + a + ">.");
         return r;
       }
     }
-    function R1(e, r) {
+    function C1(e, r) {
       {
         if (!e._store || e._store.validated || e.key != null)
           return;
         e._store.validated = !0;
-        var a = ie(r);
-        if (_1[a])
+        var a = oe(r);
+        if (T1[a])
           return;
-        _1[a] = !0;
+        T1[a] = !0;
         var l = "";
-        e && e._owner && e._owner !== G.current && (l = " It was passed a child from " + S(e._owner.type) + "."), M(e), _('Each child in a list should have a unique "key" prop.%s%s See https://reactjs.org/link/warning-keys for more information.', a, l), M(null);
+        e && e._owner && e._owner !== e1.current && (l = " It was passed a child from " + M(e._owner.type) + "."), L(e), E('Each child in a list should have a unique "key" prop.%s%s See https://reactjs.org/link/warning-keys for more information.', a, l), L(null);
       }
     }
-    function E1(e, r) {
+    function k1(e, r) {
       {
         if (typeof e != "object")
           return;
-        if (K(e))
+        if (Q(e))
           for (var a = 0; a < e.length; a++) {
             var l = e[a];
-            H(l) && R1(l, r);
+            r1(l) && C1(l, r);
           }
-        else if (H(e))
+        else if (r1(e))
           e._store && (e._store.validated = !0);
         else if (e) {
-          var v = D1(e);
-          if (typeof v == "function" && v !== e.entries)
-            for (var x = v.call(e), c; !(c = x.next()).done; )
-              H(c.value) && R1(c.value, r);
+          var h = P(e);
+          if (typeof h == "function" && h !== e.entries)
+            for (var p = h.call(e), d; !(d = p.next()).done; )
+              r1(d.value) && C1(d.value, r);
         }
       }
     }
-    function se(e) {
+    function ce(e) {
       {
         var r = e.type;
         if (r == null || typeof r == "string")
@@ -544,102 +544,102 @@ Check the top-level render call using <` + a + ">.");
           a = r.propTypes;
         else if (typeof r == "object" && (r.$$typeof === u || // Note: Memo only checks outer props here.
         // Inner props are checked in the reconciler.
-        r.$$typeof === j))
+        r.$$typeof === y))
           a = r.propTypes;
         else
           return;
         if (a) {
-          var l = S(r);
-          q1(a, e.props, "prop", l, e);
-        } else if (r.PropTypes !== void 0 && !X) {
-          X = !0;
-          var v = S(r);
-          _("Component %s declared `PropTypes` instead of `propTypes`. Did you misspell the property assignment?", v || "Unknown");
+          var l = M(r);
+          K1(a, e.props, "prop", l, e);
+        } else if (r.PropTypes !== void 0 && !t1) {
+          t1 = !0;
+          var h = M(r);
+          E("Component %s declared `PropTypes` instead of `propTypes`. Did you misspell the property assignment?", h || "Unknown");
         }
-        typeof r.getDefaultProps == "function" && !r.getDefaultProps.isReactClassApproved && _("getDefaultProps is only used on classic React.createClass definitions. Use a static property named `defaultProps` instead.");
+        typeof r.getDefaultProps == "function" && !r.getDefaultProps.isReactClassApproved && E("getDefaultProps is only used on classic React.createClass definitions. Use a static property named `defaultProps` instead.");
       }
     }
-    function oe(e) {
+    function ue(e) {
       {
         for (var r = Object.keys(e.props), a = 0; a < r.length; a++) {
           var l = r[a];
           if (l !== "children" && l !== "key") {
-            M(e), _("Invalid prop `%s` supplied to `React.Fragment`. React.Fragment can only have `key` and `children` props.", l), M(null);
+            L(e), E("Invalid prop `%s` supplied to `React.Fragment`. React.Fragment can only have `key` and `children` props.", l), L(null);
             break;
           }
         }
-        e.ref !== null && (M(e), _("Invalid attribute `ref` supplied to `React.Fragment`."), M(null));
+        e.ref !== null && (L(e), E("Invalid attribute `ref` supplied to `React.Fragment`."), L(null));
       }
     }
-    var w1 = {};
-    function T1(e, r, a, l, v, x) {
+    var S1 = {};
+    function O1(e, r, a, l, h, p) {
       {
-        var c = $1(e);
-        if (!c) {
-          var s = "";
-          (e === void 0 || typeof e == "object" && e !== null && Object.keys(e).length === 0) && (s += " You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.");
-          var R = le();
-          R ? s += R : s += j1();
-          var b;
-          e === null ? b = "null" : K(e) ? b = "array" : e !== void 0 && e.$$typeof === i ? (b = "<" + (S(e.type) || "Unknown") + " />", s = " Did you accidentally export a JSX literal instead of a component?") : b = typeof e, _("React.jsx: type is invalid -- expected a string (for built-in components) or a class/function (for composite components) but got: %s.%s", b, s);
+        var d = B1(e);
+        if (!d) {
+          var c = "";
+          (e === void 0 || typeof e == "object" && e !== null && Object.keys(e).length === 0) && (c += " You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.");
+          var _ = ie();
+          _ ? c += _ : c += R1();
+          var g;
+          e === null ? g = "null" : Q(e) ? g = "array" : e !== void 0 && e.$$typeof === s ? (g = "<" + (M(e.type) || "Unknown") + " />", c = " Did you accidentally export a JSX literal instead of a component?") : g = typeof e, E("React.jsx: type is invalid -- expected a string (for built-in components) or a class/function (for composite components) but got: %s.%s", g, c);
         }
-        var y = ae(e, r, a, v, x);
-        if (y == null)
-          return y;
-        if (c) {
-          var w = r.children;
-          if (w !== void 0)
+        var m = se(e, r, a, h, p);
+        if (m == null)
+          return m;
+        if (d) {
+          var C = r.children;
+          if (C !== void 0)
             if (l)
-              if (K(w)) {
-                for (var D = 0; D < w.length; D++)
-                  E1(w[D], e);
-                Object.freeze && Object.freeze(w);
+              if (Q(C)) {
+                for (var A = 0; A < C.length; A++)
+                  k1(C[A], e);
+                Object.freeze && Object.freeze(C);
               } else
-                _("React.jsx: Static children should always be an array. You are likely explicitly calling React.jsxs or React.jsxDEV. Use the Babel transform instead.");
+                E("React.jsx: Static children should always be an array. You are likely explicitly calling React.jsxs or React.jsxDEV. Use the Babel transform instead.");
             else
-              E1(w, e);
+              k1(C, e);
         }
-        if (A.call(r, "key")) {
-          var O = S(e), E = Object.keys(r).filter(function(he) {
-            return he !== "key";
-          }), Q = E.length > 0 ? "{key: someKey, " + E.join(": ..., ") + ": ...}" : "{key: someKey}";
-          if (!w1[O + Q]) {
-            var ve = E.length > 0 ? "{" + E.join(": ..., ") + ": ...}" : "{}";
-            _(`A props object containing a "key" prop is being spread into JSX:
+        if (W.call(r, "key")) {
+          var N = M(e), T = Object.keys(r).filter(function(xe) {
+            return xe !== "key";
+          }), n1 = T.length > 0 ? "{key: someKey, " + T.join(": ..., ") + ": ...}" : "{key: someKey}";
+          if (!S1[N + n1]) {
+            var pe = T.length > 0 ? "{" + T.join(": ..., ") + ": ...}" : "{}";
+            E(`A props object containing a "key" prop is being spread into JSX:
   let props = %s;
   <%s {...props} />
 React keys must be passed directly to JSX without using spread:
   let props = %s;
-  <%s key={someKey} {...props} />`, Q, O, ve, O), w1[O + Q] = !0;
+  <%s key={someKey} {...props} />`, n1, N, pe, N), S1[N + n1] = !0;
           }
         }
-        return e === d ? oe(y) : se(y), y;
+        return e === i ? ue(m) : ce(m), m;
       }
     }
-    function ce(e, r, a) {
-      return T1(e, r, a, !0);
+    function fe(e, r, a) {
+      return O1(e, r, a, !0);
     }
-    function ue(e, r, a) {
-      return T1(e, r, a, !1);
+    function de(e, r, a) {
+      return O1(e, r, a, !1);
     }
-    var fe = ue, de = ce;
-    Z.Fragment = d, Z.jsx = fe, Z.jsxs = de;
-  })()), Z;
+    var he = de, ve = fe;
+    B.Fragment = i, B.jsx = he, B.jsxs = ve;
+  })()), B;
 }
-var P1;
+var L1;
 function _e() {
-  return P1 || (P1 = 1, process.env.NODE_ENV === "production" ? V.exports = ye() : V.exports = je()), V.exports;
+  return L1 || (L1 = 1, process.env.NODE_ENV === "production" ? z.exports = je() : z.exports = Ee()), z.exports;
 }
 var t = _e();
-function Re({ children: n }) {
+function we({ children: n }) {
   return /* @__PURE__ */ t.jsx("div", { className: "rounded-lg bg-white p-4 border border-1 border-gray-200", children: n });
 }
-Re.Heading = function({ className: n, children: i }) {
-  return /* @__PURE__ */ t.jsx("h2", { className: `text-xl font-bold tracking-tight text-gray-800 pb-2 ${n}`, children: i });
+we.Heading = function({ className: n, children: s }) {
+  return /* @__PURE__ */ t.jsx("h2", { className: `text-xl font-bold tracking-tight text-gray-800 pb-2 ${n}`, children: s });
 };
-function Ae({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }) {
-  const h = !n && !!f, g = (u) => {
-    h && u.preventDefault(), f && f(u);
+function Fe({ href: n, to: s, children: o, className: i = "", onClick: f, ...b }) {
+  const v = !n && !!f, x = (u) => {
+    v && u.preventDefault(), f && f(u);
   };
   return /* @__PURE__ */ t.jsx(
     "a",
@@ -647,16 +647,16 @@ function Ae({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }
       href: n || "#",
       target: n != null && n.startsWith("http") ? "_blank" : void 0,
       rel: n != null && n.startsWith("http") ? "noopener noreferrer" : void 0,
-      className: `inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-500 font-semibold text-white py-1 px-2 rounded ${d}`,
-      onClick: g,
-      ...m,
+      className: `inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-500 font-semibold text-white py-1 px-2 rounded ${i}`,
+      onClick: x,
+      ...b,
       children: o
     }
   );
 }
-function Fe({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }) {
-  const h = !n && !!f, g = (u) => {
-    h && u.preventDefault(), f && f(u);
+function Ze({ href: n, to: s, children: o, className: i = "", onClick: f, ...b }) {
+  const v = !n && !!f, x = (u) => {
+    v && u.preventDefault(), f && f(u);
   };
   return /* @__PURE__ */ t.jsx(
     "a",
@@ -664,16 +664,16 @@ function Fe({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }
       href: n || "#",
       target: n != null && n.startsWith("http") ? "_blank" : void 0,
       rel: n != null && n.startsWith("http") ? "noopener noreferrer" : void 0,
-      className: `inline-flex items-center gap-1 bg-transparent hover:bg-blue-500 text-blue-600 font-semibold hover:text-white py-1 px-2 border border-blue-600 hover:border-transparent rounded ${d}`,
-      onClick: g,
-      ...m,
+      className: `inline-flex items-center gap-1 bg-transparent hover:bg-blue-500 text-blue-600 font-semibold hover:text-white py-1 px-2 border border-blue-600 hover:border-transparent rounded ${i}`,
+      onClick: x,
+      ...b,
       children: o
     }
   );
 }
-function Ze({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }) {
-  const h = !n && !!f, g = (u) => {
-    h && u.preventDefault(), f && f(u);
+function We({ href: n, to: s, children: o, className: i = "", onClick: f, ...b }) {
+  const v = !n && !!f, x = (u) => {
+    v && u.preventDefault(), f && f(u);
   };
   return /* @__PURE__ */ t.jsx(
     "a",
@@ -681,16 +681,16 @@ function Ze({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }
       href: n || "#",
       target: n != null && n.startsWith("http") ? "_blank" : void 0,
       rel: n != null && n.startsWith("http") ? "noopener noreferrer" : void 0,
-      className: `inline-flex items-center gap-1 bg-transparent hover:bg-gray-500 text-gray-500 font-semibold hover:text-white py-1 px-2 border border-gray-500 hover:border-transparent rounded ${d}`,
-      onClick: g,
-      ...m,
+      className: `inline-flex items-center gap-1 bg-transparent hover:bg-gray-500 text-gray-500 font-semibold hover:text-white py-1 px-2 border border-gray-500 hover:border-transparent rounded ${i}`,
+      onClick: x,
+      ...b,
       children: o
     }
   );
 }
-function Le({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }) {
-  const h = !n && !!f, g = (u) => {
-    h && u.preventDefault(), f && f(u);
+function $e({ href: n, to: s, children: o, className: i = "", onClick: f, ...b }) {
+  const v = !n && !!f, x = (u) => {
+    v && u.preventDefault(), f && f(u);
   };
   return /* @__PURE__ */ t.jsx(
     "a",
@@ -698,15 +698,15 @@ function Le({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }
       href: n || "#",
       target: n != null && n.startsWith("http") ? "_blank" : void 0,
       rel: n != null && n.startsWith("http") ? "noopener noreferrer" : void 0,
-      className: `inline-flex items-center gap-1 hover:bg-gray-400 bg-gray-500 font-semibold text-white py-1 px-2 rounded ${d}`,
-      onClick: g,
-      ...m,
+      className: `inline-flex items-center gap-1 hover:bg-gray-400 bg-gray-500 font-semibold text-white py-1 px-2 rounded ${i}`,
+      onClick: x,
+      ...b,
       children: o
     }
   );
 }
-function Ee({ className: n }) {
-  return /* @__PURE__ */ t.jsx("svg", { id: "Signet", xmlns: "http://www.w3.org/2000/svg", preserveAspectRatio: "xMidYMid meet", viewBox: "0 0 250 250", className: n, children: /* @__PURE__ */ t.jsx("g", { id: "Logo_-_Signet", children: /* @__PURE__ */ t.jsx("g", { id: "Signet-2", "data-name": "Signet", children: /* @__PURE__ */ t.jsxs("g", { children: [
+function Re({ className: n, ...s }) {
+  return /* @__PURE__ */ t.jsx("svg", { ...s, id: "Signet", xmlns: "http://www.w3.org/2000/svg", preserveAspectRatio: "xMidYMid meet", viewBox: "0 0 250 250", className: n, children: /* @__PURE__ */ t.jsx("g", { id: "Logo_-_Signet", children: /* @__PURE__ */ t.jsx("g", { id: "Signet-2", "data-name": "Signet", children: /* @__PURE__ */ t.jsxs("g", { children: [
     /* @__PURE__ */ t.jsx("path", { fill: "currentColor", d: "M12.74,155.82l45.56,45.65c1.44,1.44,3.77,1.44,5.2,0l45.11-45.27c1.43-1.44,1.43-3.76,0-5.19l-45.36-45.39c-1.43-1.43-3.75-1.44-5.19,0l-45.31,45.01c-1.44,1.43-1.45,3.76-.01,5.2Z" }),
     /* @__PURE__ */ t.jsx("path", { fill: "currentColor", d: "M69.86,99.25l45.56,45.65c1.44,1.44,3.77,1.44,5.2,0l45.11-45.27c1.43-1.44,1.43-3.76,0-5.19l-45.36-45.39c-1.43-1.43-3.75-1.44-5.19,0l-45.31,45.01c-1.44,1.43-1.45,3.76-.01,5.2Z" }),
     /* @__PURE__ */ t.jsx("path", { fill: "currentColor", d: "M126.51,155.89l45.56,45.65c1.44,1.44,3.77,1.44,5.2,0l45.11-45.27c1.43-1.44,1.43-3.76,0-5.19l-45.36-45.39c-1.43-1.43-3.75-1.44-5.19,0l-45.31,45.01c-1.44,1.43-1.45,3.76-.01,5.2Z" }),
@@ -714,30 +714,30 @@ function Ee({ className: n }) {
     /* @__PURE__ */ t.jsx("rect", { fill: "currentColor", x: "105.76", y: "84.94", width: "152.12", height: "10.09", rx: "5.05", ry: "5.05", transform: "translate(246.75 282.18) rotate(-135)" })
   ] }) }) }) });
 }
-function We({ url: n, className: i = "" }) {
+function Ie({ url: n, className: s = "" }) {
   if (!n)
     return null;
-  const { t: o } = e1();
-  return /* @__PURE__ */ t.jsx("div", { className: `flex gap-2 ${i}`, children: /* @__PURE__ */ t.jsxs(
+  const { t: o } = l1();
+  return /* @__PURE__ */ t.jsx("div", { className: `flex gap-2 ${s}`, children: /* @__PURE__ */ t.jsxs(
     "a",
     {
       href: n,
       target: "_blank",
       className: "text-sm inline-flex items-center gap-1 bg-transparent hover:bg-blue-500 text-blue-600 font-semibold hover:text-white py-1 px-2 border border-blue-600 hover:border-transparent rounded",
       children: [
-        /* @__PURE__ */ t.jsx(Ee, { className: "size-4" }),
+        /* @__PURE__ */ t.jsx(Re, { className: "size-4", "aria-hidden": "true" }),
         " ",
         o("openSibDpp")
       ]
     }
   ) });
 }
-function we({
+function Te({
   title: n,
-  titleId: i,
+  titleId: s,
   ...o
-}, d) {
-  return /* @__PURE__ */ U.createElement("svg", Object.assign({
+}, i) {
+  return /* @__PURE__ */ K.createElement("svg", Object.assign({
     xmlns: "http://www.w3.org/2000/svg",
     fill: "none",
     viewBox: "0 0 24 24",
@@ -745,32 +745,45 @@ function we({
     stroke: "currentColor",
     "aria-hidden": "true",
     "data-slot": "icon",
-    ref: d,
-    "aria-labelledby": i
-  }, o), n ? /* @__PURE__ */ U.createElement("title", {
-    id: i
-  }, n) : null, /* @__PURE__ */ U.createElement("path", {
+    ref: i,
+    "aria-labelledby": s
+  }, o), n ? /* @__PURE__ */ K.createElement("title", {
+    id: s
+  }, n) : null, /* @__PURE__ */ K.createElement("path", {
     strokeLinecap: "round",
     strokeLinejoin: "round",
     d: "M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99"
   }));
 }
-const Te = /* @__PURE__ */ U.forwardRef(we);
-function $e({ children: n, loading: i, message: o }) {
-  const d = L.Children.toArray(n), f = d.find((h) => L.isValidElement(h) && h.type === "footer"), m = d.filter((h) => !L.isValidElement(h) || h.type !== "footer");
+const Ce = /* @__PURE__ */ K.forwardRef(Te);
+function Be({ children: n, loading: s, message: o }) {
+  const i = Y.Children.toArray(n), f = i.find((v) => Y.isValidElement(v) && v.type === "footer"), b = i.filter((v) => !Y.isValidElement(v) || v.type !== "footer");
   return /* @__PURE__ */ t.jsx("div", { className: "flex items-stretch inset-0 bg-gray-50 min-h-screen p-4 xl:pt-10", children: /* @__PURE__ */ t.jsxs("div", { className: "flex flex-col flex-1 max-w-7xl mx-auto gap-4 justify-between", children: [
-    /* @__PURE__ */ t.jsx(Ce, { children: m, loading: i, message: o }),
+    /* @__PURE__ */ t.jsx(ke, { children: b, loading: s, message: o }),
     /* @__PURE__ */ t.jsx("div", { children: f })
   ] }) });
 }
-function Ce({ loading: n, message: i, children: o }) {
-  return n ? /* @__PURE__ */ t.jsxs("div", { className: "flex flex-col flex-1 justify-center items-center gap-4", children: [
-    /* @__PURE__ */ t.jsx(Te, { className: "h-12 w-12 animate-spin text-gray-400" }),
-    i && /* @__PURE__ */ t.jsx("p", { className: "text-center text-lg text-gray-600", children: i })
-  ] }) : i ? /* @__PURE__ */ t.jsx("div", { className: "flex flex-col flex-1 justify-center items-center gap-4", children: /* @__PURE__ */ t.jsx("p", { className: "text-center text-lg text-gray-600", children: i }) }) : /* @__PURE__ */ t.jsx("div", { className: "flex flex-col gap-4", children: o });
+function ke({ loading: n, message: s, children: o }) {
+  const i = n || !!s;
+  return /* @__PURE__ */ t.jsxs(t.Fragment, { children: [
+    /* @__PURE__ */ t.jsxs(
+      "div",
+      {
+        role: "status",
+        "aria-live": "polite",
+        "aria-busy": n || void 0,
+        className: i ? "flex flex-col flex-1 justify-center items-center gap-4" : "sr-only",
+        children: [
+          n && /* @__PURE__ */ t.jsx(Ce, { "aria-hidden": "true", className: "h-12 w-12 animate-spin text-gray-400" }),
+          s && /* @__PURE__ */ t.jsx("p", { className: "text-center text-lg text-gray-600", children: s })
+        ]
+      }
+    ),
+    !i && /* @__PURE__ */ t.jsx("main", { className: "flex flex-col gap-4", children: o })
+  ] });
 }
-function Se({ className: n }) {
-  return /* @__PURE__ */ t.jsx("svg", { id: "Signet", xmlns: "http://www.w3.org/2000/svg", preserveAspectRatio: "xMidYMid meet", viewBox: "0 0 250 250", className: n, children: /* @__PURE__ */ t.jsx("g", { id: "Logo_-_Signet", children: /* @__PURE__ */ t.jsx("g", { id: "Signet-2", "data-name": "Signet", children: /* @__PURE__ */ t.jsxs("g", { children: [
+function Se({ className: n, ...s }) {
+  return /* @__PURE__ */ t.jsx("svg", { ...s, id: "Signet", xmlns: "http://www.w3.org/2000/svg", preserveAspectRatio: "xMidYMid meet", viewBox: "0 0 250 250", className: n, children: /* @__PURE__ */ t.jsx("g", { id: "Logo_-_Signet", children: /* @__PURE__ */ t.jsx("g", { id: "Signet-2", "data-name": "Signet", children: /* @__PURE__ */ t.jsxs("g", { children: [
     /* @__PURE__ */ t.jsx("path", { style: { fill: "#191a1a" }, d: "M12.74,155.82l45.56,45.65c1.44,1.44,3.77,1.44,5.2,0l45.11-45.27c1.43-1.44,1.43-3.76,0-5.19l-45.36-45.39c-1.43-1.43-3.75-1.44-5.19,0l-45.31,45.01c-1.44,1.43-1.45,3.76-.01,5.2Z" }),
     /* @__PURE__ */ t.jsx("path", { style: { fill: "#019b9f" }, d: "M69.86,99.25l45.56,45.65c1.44,1.44,3.77,1.44,5.2,0l45.11-45.27c1.43-1.44,1.43-3.76,0-5.19l-45.36-45.39c-1.43-1.43-3.75-1.44-5.19,0l-45.31,45.01c-1.44,1.43-1.45,3.76-.01,5.2Z" }),
     /* @__PURE__ */ t.jsx("path", { style: { fill: "#019b9f" }, d: "M126.51,155.89l45.56,45.65c1.44,1.44,3.77,1.44,5.2,0l45.11-45.27c1.43-1.44,1.43-3.76,0-5.19l-45.36-45.39c-1.43-1.43-3.75-1.44-5.19,0l-45.31,45.01c-1.44,1.43-1.45,3.76-.01,5.2Z" }),
@@ -778,64 +791,80 @@ function Se({ className: n }) {
     /* @__PURE__ */ t.jsx("rect", { style: { fill: "#019b9f" }, x: "105.76", y: "84.94", width: "152.12", height: "10.09", rx: "5.05", ry: "5.05", transform: "translate(246.75 282.18) rotate(-135)" })
   ] }) }) }) });
 }
-function ke() {
+function Oe() {
   return /* @__PURE__ */ t.jsxs("div", { className: "flex gap-1 pr-1", children: [
-    /* @__PURE__ */ t.jsx(Se, { className: "size-4" }),
+    /* @__PURE__ */ t.jsx(Se, { className: "size-4", "aria-hidden": "true" }),
     /* @__PURE__ */ t.jsx("span", { children: "Powered by" }),
     /* @__PURE__ */ t.jsx("a", { className: "font-semibold hover:underline", href: "https://durablox.cloud", target: "_blank", children: "Durablox.cloud" })
   ] });
 }
-function Oe({ children: n, tooltip: i }) {
-  const [o, d] = C1(!1), [f, m] = C1({ top: 0, left: 0 }), h = S1(null), g = S1(null);
-  function u() {
-    if (h.current) {
-      const p = h.current.getBoundingClientRect();
-      m({
-        top: p.top - 8,
-        left: p.left + p.width / 2
+const Pe = 120;
+function Me({ children: n, tooltip: s }) {
+  const [o, i] = P1(!1), [f, b] = P1({ top: 0, left: 0 }), v = a1(null), x = a1(null), u = a1(null), S = ge(), j = $(() => {
+    if (v.current) {
+      const w = v.current.getBoundingClientRect();
+      b({
+        top: w.top - 8,
+        left: w.left + w.width / 2
       });
     }
-  }
-  const C = pe(() => {
-    if (!g.current) return;
-    const p = g.current, j = p.getBoundingClientRect(), T = 8;
-    j.right > window.innerWidth && (p.style.left = window.innerWidth - j.width - T + "px", p.style.transform = "translateY(-100%)"), j.left < 0 && (p.style.left = T + "px", p.style.transform = "translateY(-100%)");
+  }, []), y = $(() => {
+    u.current && (clearTimeout(u.current), u.current = null);
+  }, []), k = $(() => {
+    y(), j(), i(!0);
+  }, [y, j]), O = $(() => {
+    y(), u.current = setTimeout(() => i(!1), Pe);
+  }, [y]), F = $(() => {
+    if (!x.current)
+      return;
+    const w = x.current, P = w.getBoundingClientRect(), R = 8;
+    P.right > window.innerWidth && (w.style.left = window.innerWidth - P.width - R + "px", w.style.transform = "translateY(-100%)"), P.left < 0 && (w.style.left = R + "px", w.style.transform = "translateY(-100%)");
   }, []);
-  return xe(() => {
-    o && C();
-  }, [o, f, C]), ge(() => {
-    if (!o) return;
-    function p(j) {
-      h.current && !h.current.contains(j.target) && d(!1);
+  return be(() => {
+    o && F();
+  }, [o, f, F]), M1(() => y, [y]), M1(() => {
+    if (!o)
+      return;
+    function w(R) {
+      v.current && !v.current.contains(R.target) && x.current && !x.current.contains(R.target) && i(!1);
     }
-    return document.addEventListener("pointerdown", p), () => document.removeEventListener("pointerdown", p);
-  }, [o]), i ? /* @__PURE__ */ t.jsxs(
-    "div",
+    function P(R) {
+      R.key === "Escape" && (y(), i(!1));
+    }
+    return document.addEventListener("pointerdown", w), document.addEventListener("keydown", P), () => {
+      document.removeEventListener("pointerdown", w), document.removeEventListener("keydown", P);
+    };
+  }, [o, y]), s ? /* @__PURE__ */ t.jsxs(
+    "button",
     {
-      ref: h,
-      className: "relative inline-block cursor-pointer",
-      onMouseEnter: () => {
-        u(), d(!0);
-      },
-      onMouseLeave: () => d(!1),
-      onClick: () => {
-        u(), d((p) => !p);
-      },
+      type: "button",
+      ref: v,
+      className: "relative inline-block cursor-pointer text-left",
+      "aria-describedby": o ? S : void 0,
+      onMouseEnter: k,
+      onMouseLeave: O,
+      onFocus: k,
+      onBlur: O,
+      onClick: () => o ? i(!1) : k(),
       children: [
         n,
-        o && me(
+        o && ye(
           /* @__PURE__ */ t.jsx(
             "div",
             {
-              ref: g,
-              className: "fixed z-50 rounded bg-gray-800 px-3 py-2 text-sm text-white shadow-lg pointer-events-none",
+              ref: x,
+              id: S,
+              role: "tooltip",
+              className: "fixed z-50 rounded bg-gray-800 px-3 py-2 text-sm text-white shadow-lg",
               style: {
                 top: f.top,
                 left: f.left,
                 transform: "translate(-50%, -100%)",
                 maxWidth: "min(90vw, 400px)"
               },
-              children: i
+              onMouseEnter: y,
+              onMouseLeave: O,
+              children: s
             }
           ),
           document.body
@@ -844,19 +873,23 @@ function Oe({ children: n, tooltip: i }) {
     }
   ) : /* @__PURE__ */ t.jsx("div", { className: "relative inline-block", children: n });
 }
-function Ie({ serverVersion: n, clientVersion: i, licensesUri: o }) {
-  const { t: d } = e1();
-  return /* @__PURE__ */ t.jsxs("div", { className: "flex text-gray-500 text-xs justify-between", children: [
-    /* @__PURE__ */ t.jsx(ke, {}),
-    /* @__PURE__ */ t.jsxs("div", { className: "flex gap-2", children: [
-      /* @__PURE__ */ t.jsx(Oe, { tooltip: n, children: i }),
-      /* @__PURE__ */ t.jsx("a", { className: "font-semibold hover:underline cursor-pointer", href: o, target: "_blank", children: d("licenses") })
+function Ye({ serverVersion: n, clientVersion: s, licensesUri: o, disclaimer: i }) {
+  const { t: f } = l1();
+  return /* @__PURE__ */ t.jsxs("div", { children: [
+    i && /* @__PURE__ */ t.jsx("p", { className: "lg:hidden text-xs text-gray-600 text-center mb-4 px-4", children: i }),
+    /* @__PURE__ */ t.jsxs("div", { className: "flex text-gray-500 text-xs justify-between items-center", children: [
+      /* @__PURE__ */ t.jsx(Oe, {}),
+      i && /* @__PURE__ */ t.jsx("span", { className: "hidden lg:block text-gray-600 text-center px-4", children: i }),
+      /* @__PURE__ */ t.jsxs("div", { className: "flex gap-2 shrink-0", children: [
+        /* @__PURE__ */ t.jsx(Me, { tooltip: n, children: s }),
+        /* @__PURE__ */ t.jsx("a", { className: "font-semibold hover:underline cursor-pointer", href: o, target: "_blank", children: f("licenses") })
+      ] })
     ] })
   ] });
 }
-function Be({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }) {
-  const h = !n && !!f, g = (u) => {
-    h && u.preventDefault(), f && f(u);
+function Ve({ href: n, to: s, children: o, className: i = "", onClick: f, ...b }) {
+  const v = !n && !!f, x = (u) => {
+    v && u.preventDefault(), f && f(u);
   };
   return /* @__PURE__ */ t.jsx(
     "a",
@@ -864,15 +897,15 @@ function Be({ href: n, to: i, children: o, className: d = "", onClick: f, ...m }
       href: n || "#",
       target: n != null && n.startsWith("http") ? "_blank" : void 0,
       rel: n != null && n.startsWith("http") ? "noopener noreferrer" : void 0,
-      className: `font-semibold inline-flex items-center gap-1 text-blue-600 hover:underline ${d}`,
-      onClick: g,
-      ...m,
+      className: `font-semibold inline-flex items-center gap-1 text-blue-600 hover:underline ${i}`,
+      onClick: x,
+      ...b,
       children: o
     }
   );
 }
-function Ye({ className: n }) {
-  return /* @__PURE__ */ t.jsx("svg", { xmlns: "http://www.w3.org/2000/svg", viewBox: "0 0 900 250", preserveAspectRatio: "xMidYMid meet", className: n, children: /* @__PURE__ */ t.jsxs("g", { children: [
+function Ue({ className: n, ...s }) {
+  return /* @__PURE__ */ t.jsx("svg", { ...s, xmlns: "http://www.w3.org/2000/svg", viewBox: "0 0 900 250", preserveAspectRatio: "xMidYMid meet", className: n, children: /* @__PURE__ */ t.jsxs("g", { children: [
     /* @__PURE__ */ t.jsxs("g", { children: [
       /* @__PURE__ */ t.jsxs("g", { children: [
         /* @__PURE__ */ t.jsx("path", { style: { fill: "#191a1a" }, d: "M284.91,162.45v-58.8h26.71c6.38,0,12.01,1.22,16.88,3.65,4.87,2.43,8.68,5.85,11.42,10.25,2.75,4.4,4.12,9.56,4.12,15.5s-1.37,11.1-4.12,15.5c-2.74,4.4-6.55,7.81-11.42,10.25-4.87,2.44-10.5,3.65-16.88,3.65h-26.71ZM298.6,151.36h12.35c3.92,0,7.32-.74,10.2-2.23,2.88-1.48,5.12-3.61,6.72-6.38,1.6-2.77,2.4-6.01,2.4-9.7s-.8-7-2.4-9.74c-1.6-2.74-3.84-4.86-6.72-6.34-2.88-1.48-6.29-2.23-10.2-2.23h-12.35v36.62Z" }),
@@ -932,34 +965,34 @@ function Ye({ className: n }) {
     ] }) })
   ] }) });
 }
-function Ve({ text: n }) {
+function Je({ text: n }) {
   return /* @__PURE__ */ t.jsx("p", { className: "text-gray-600 pt-2", children: n });
 }
-function Pe({ id: n, type: i = "text", name: o, autoComplete: d, value: f, onChange: m, placeholder: h = "", className: g = "" }) {
+function De({ id: n, type: s = "text", name: o, autoComplete: i, value: f, onChange: b, placeholder: v = "", className: x = "" }) {
   return /* @__PURE__ */ t.jsx(
     "input",
     {
       id: n,
       name: o,
-      type: i,
-      autoComplete: d,
+      type: s,
+      autoComplete: i,
       value: f,
-      placeholder: h,
-      onChange: m,
-      className: `block w-full rounded-md bg-white px-3 py-1.5 text-base text-gray-900 border border-1 border-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-sm/6 ${g}`
+      placeholder: v,
+      onChange: b,
+      className: `block w-full rounded-md bg-white px-3 py-1.5 text-base text-gray-900 border border-1 border-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-sm/6 ${x}`
     }
   );
 }
-Pe.Label = function({ htmlFor: n = "", text: i, className: o = "" }) {
-  return /* @__PURE__ */ t.jsx("label", { htmlFor: n, className: `block text-sm font-medium text-gray-700 ${o}`, children: i });
+De.Label = function({ htmlFor: n = "", text: s, className: o = "" }) {
+  return /* @__PURE__ */ t.jsx("label", { htmlFor: n, className: `block text-sm font-medium text-gray-700 ${o}`, children: s });
 };
-function Ue({ i18nKey: n, ...i }) {
-  const { t: o } = e1();
-  return console.log(n, i), /* @__PURE__ */ t.jsx(
-    be,
+function qe({ i18nKey: n, ...s }) {
+  const { t: o } = l1();
+  return console.log(n, s), /* @__PURE__ */ t.jsx(
+    me,
     {
       i18nKey: n,
-      values: { ...i },
+      values: { ...s },
       components: {
         p: /* @__PURE__ */ t.jsx("p", { className: "mb-2 last:mb-0" }),
         b: /* @__PURE__ */ t.jsx("span", { className: "font-semibold" })
@@ -968,20 +1001,20 @@ function Ue({ i18nKey: n, ...i }) {
   );
 }
 export {
-  Re as Box,
-  Le as Button,
-  Ze as ButtonOutline,
-  $e as Container,
-  Ie as Footer,
-  Pe as Input,
-  Be as Link,
+  we as Box,
+  $e as Button,
+  We as ButtonOutline,
+  Be as Container,
+  Ye as Footer,
+  De as Input,
+  Ve as Link,
   Se as LogoColored,
-  Ee as LogoIcon,
-  Ye as LogoInline,
-  Ae as PrimaryButton,
-  Fe as PrimaryButtonOutline,
-  We as SibButton,
-  Ve as TextBlock,
-  Oe as Tooltip,
-  Ue as Translated
+  Re as LogoIcon,
+  Ue as LogoInline,
+  Fe as PrimaryButton,
+  Ze as PrimaryButtonOutline,
+  Ie as SibButton,
+  Je as TextBlock,
+  Me as Tooltip,
+  qe as Translated
 };

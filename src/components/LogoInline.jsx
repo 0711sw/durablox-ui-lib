@@ -1,6 +1,6 @@
-export default function LogoColored({ className }) {
+export default function LogoColored({ className, ...rest }) {
     return (
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" preserveAspectRatio="xMidYMid meet" className={className}>
+        <svg {...rest} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" preserveAspectRatio="xMidYMid meet" className={className}>
             <g>
                 <g>
                     <g>
