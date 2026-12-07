@@ -14,7 +14,10 @@ export default function Container({ children, loading, message }) {
 
     return (
         <div className="flex items-stretch inset-0 bg-gray-50 min-h-screen p-4 xl:pt-10">
-            <div className="flex flex-col flex-1 max-w-7xl mx-auto gap-4 justify-between">
+            {/* min-w-0 undoes the automatic minimum size of a flex item. Without it the column
+                cannot shrink below the intrinsic width of its content and pushes past the
+                padding at narrow viewports (WCAG 1.4.10). */}
+            <div className="flex flex-col flex-1 min-w-0 max-w-7xl mx-auto gap-4 justify-between">
                 <Body children={body} loading={loading} message={message} />
                 <div>{footer}</div>
             </div>

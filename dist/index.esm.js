@@ -758,7 +758,7 @@ function Te({
 const Ce = /* @__PURE__ */ K.forwardRef(Te);
 function Be({ children: n, loading: s, message: o }) {
   const i = Y.Children.toArray(n), f = i.find((v) => Y.isValidElement(v) && v.type === "footer"), b = i.filter((v) => !Y.isValidElement(v) || v.type !== "footer");
-  return /* @__PURE__ */ t.jsx("div", { className: "flex items-stretch inset-0 bg-gray-50 min-h-screen p-4 xl:pt-10", children: /* @__PURE__ */ t.jsxs("div", { className: "flex flex-col flex-1 max-w-7xl mx-auto gap-4 justify-between", children: [
+  return /* @__PURE__ */ t.jsx("div", { className: "flex items-stretch inset-0 bg-gray-50 min-h-screen p-4 xl:pt-10", children: /* @__PURE__ */ t.jsxs("div", { className: "flex flex-col flex-1 min-w-0 max-w-7xl mx-auto gap-4 justify-between", children: [
     /* @__PURE__ */ t.jsx(ke, { children: b, loading: s, message: o }),
     /* @__PURE__ */ t.jsx("div", { children: f })
   ] }) });
@@ -877,7 +877,7 @@ function Ye({ serverVersion: n, clientVersion: s, licensesUri: o, disclaimer: i 
   const { t: f } = l1();
   return /* @__PURE__ */ t.jsxs("div", { children: [
     i && /* @__PURE__ */ t.jsx("p", { className: "lg:hidden text-xs text-gray-600 text-center mb-4 px-4", children: i }),
-    /* @__PURE__ */ t.jsxs("div", { className: "flex text-gray-500 text-xs justify-between items-center", children: [
+    /* @__PURE__ */ t.jsxs("div", { className: "flex flex-wrap gap-2 text-gray-500 text-xs justify-between items-center", children: [
       /* @__PURE__ */ t.jsx(Oe, {}),
       i && /* @__PURE__ */ t.jsx("span", { className: "hidden lg:block text-gray-600 text-center px-4", children: i }),
       /* @__PURE__ */ t.jsxs("div", { className: "flex gap-2 shrink-0", children: [
